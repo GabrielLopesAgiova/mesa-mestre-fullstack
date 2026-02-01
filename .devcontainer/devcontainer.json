@@ -1,0 +1,7 @@
+{
+  "name": "mesa-mestre",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "app",
+  "workspaceFolder": "/workspaces",
+  "remoteUser": "node"
+}
